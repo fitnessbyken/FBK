@@ -4,235 +4,294 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
-    <link rel="icon" type="image/png" sizes="64x64" href="images/favicon-64.png" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="64x64"
+      href="images/favicon-64.png"
+    />
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
     <meta property="og:site_name" content="Fitness By Ken" />
     <meta property="og:title" content="Fitness By Ken" />
-    <meta property="og:description" content="Personal training, online coaching, nutrition coaching, and HYROX training built around accountability and sustainable results." />
+    <meta
+      property="og:description"
+      content="Personal training, online coaching, nutrition coaching, and HYROX training built around accountability and sustainable results."
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://fitnessbyken.com/images/social-preview.png" />
+    <meta
+      property="og:image"
+      content="https://fitnessbyken.com/images/social-preview.png"
+    />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Fitness By Ken" />
-    <meta name="twitter:description" content="Personal training, online coaching, nutrition coaching, and HYROX training built around accountability and sustainable results." />
-    <meta name="twitter:image" content="https://fitnessbyken.com/images/social-preview.png" />
-    <title>Terms of Service | Fitness By Ken</title>
-    <meta name="description" content="Review the Fitness By Ken terms of service for coaching purchases, billing, cancellations, refunds, and client responsibilities." />
-    <script type="module" src="js/dashboard.js"></script>
-    <link rel="stylesheet" href="style.css" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap"
-      rel="stylesheet"
+    <meta
+      name="twitter:description"
+      content="Personal training, online coaching, nutrition coaching, and HYROX training built around accountability and sustainable results."
     />
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZZPK3X25HK"></script>
+    <meta
+      name="twitter:image"
+      content="https://fitnessbyken.com/images/social-preview.png"
+    />
+    <title>Terms of Service | Fitness By Ken</title>
+    <meta
+      name="description"
+      content="Review the Fitness By Ken terms of service for coaching purchases, billing, cancellations, refunds, and client responsibilities."
+    />
+    <link rel="stylesheet" href="coaching.css" />
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-ZZPK3X25HK"
+    ></script>
     <script>
       window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
+      function gtag() {
+        dataLayer.push(arguments);
+      }
       gtag("js", new Date());
       gtag("config", "G-ZZPK3X25HK");
     </script>
   </head>
-  <body class="legal-page">
-    <!-- HEADER / NAV -->
-    <header class="header">
-      <div class="container nav">
-        <a href="index.html" class="logo logo-mark" aria-label="Fitness By Ken home"><img src="images/logo-horizontal-nav.svg" alt="Fitness By Ken" /></a>
-        <div class="nav-links" id="navLinks">
-          <a href="index.html">Home</a>
-          <a href="products.html">Coaching</a>
-
-          <a href="scheduling.html">Schedule</a>
-          <a href="aboutme.html">About</a>
-          <a href="login.html" class="login-link loginHidden">Login</a>
+  <body>
+    <header>
+      <nav>
+        <a class="brand" href="index.html#"
+          ><img src="images/logo-circle.svg" alt="" />Fitness By Ken</a
+        >
+        <div class="links">
+          <a href="products.html">Coaching</a
+          ><a href="index.html#results">Results</a
+          ><a href="aboutme.html">About Ken</a
+          ><a href="scheduling.html">Free call</a
+          ><a class="btn" href="products.html#enroll">Start coaching</a>
         </div>
-      </div>
-
-      <div class="container nav mobile-nav">
-        <a href="index.html" class="logo logo-mark mobile-logo-mark" aria-label="Fitness By Ken home"><img src="images/logo-circle.svg" alt="Fitness By Ken" /><span>Fitness By Ken</span></a>
-
-        <div class="mobile-right">
-          <a href="login.html" class="login-link loginHidden">Login</a>
-          <button
-            class="hamburger"
-            id="hamburger"
-            type="button"
-            aria-label="Open navigation menu"
-            aria-controls="navLinksMobile"
-            aria-expanded="false"
-          >
-            ☰
-          </button>
-        </div>
-        <div class="nav-links" id="navLinksMobile">
-          <a href="index.html">Home</a>
-          <a href="products.html">Coaching</a>
-
-          <a href="scheduling.html">Schedule</a>
-          <a href="aboutme.html">About</a>
-        </div>
+      </nav>
+      <div class="mobile">
+        <a href="products.html">Coaching</a
+        ><a href="index.html#results">Results</a
+        ><a href="aboutme.html">About Ken</a
+        ><a href="scheduling.html">Free call</a>
       </div>
     </header>
-
-    <section class="legal-document tos">
-      <div class="legal-card">
+    <main>
+      <div class="wrap policy-head" id="top">
+        <b>Fitness By Ken LLC</b>
         <h1>Terms of Service</h1>
-        <p>
-          By purchasing any coaching service or program, you agree to the
-          following terms:
-        </p>
+      </div>
+      <section class="wrap policy">
+        <aside>
+          <details>
+            <summary>Jump to a section</summary>
+            <a href="#commitment-billing">Commitment & Billing</a
+            ><a href="#auto-renewal">Auto-Renewal</a
+            ><a href="#cancellation-policy">Cancellation Policy</a
+            ><a href="#pause-policy">Pause Policy</a
+            ><a href="#refund-policy">Refund Policy</a
+            ><a href="#coaching-services">Coaching Services</a
+            ><a href="#scope-of-support">Scope of Support</a
+            ><a href="#client-responsibility">Client Responsibility</a
+            ><a href="#check-ins-compliance">Check-Ins & Compliance</a
+            ><a href="#communication">Communication</a
+            ><a href="#results-not-guaranteed">Results Not Guaranteed</a
+            ><a href="#health-liability-disclaimer"
+              >Health & Liability Disclaimer</a
+            ><a href="#payment-issues">Payment Issues</a
+            ><a href="#payment-obligations-collections"
+              >Payment Obligations & Collections</a
+            ><a href="#chargebacks-disputes">Chargebacks & Disputes</a
+            ><a href="#program-modifications">Program Modifications</a
+            ><a href="#termination">Termination</a
+            ><a href="#governing-law">Governing Law</a>
+          </details>
+        </aside>
+        <article>
+          <p>
+            By purchasing any coaching service or program, you agree to the
+            following terms:
+          </p>
 
-        <ol>
-          <li>
-            <strong>Commitment & Billing</strong> All coaching services require
-            a minimum three-calendar-month commitment. Online coaching costs $200 per month, billed monthly, with three payments totaling $600 for the initial term. By enrolling, you agree to complete the full 3-month
-            term regardless of usage or participation.
-          </li>
-          <li>
-            <strong>Auto-Renewal</strong> Online coaching continues at $200 per month after the initial three-month commitment unless canceled in accordance with this agreement.
-          </li>
-          <li>
-            <strong>Cancellation Policy</strong> Cancellation requests must be
-            submitted in writing to your coach through Trainerize before your next billing date. Cancellations will not take effect until the
-            initial 3-month commitment has been completed. After the commitment
-            period, you may cancel at any time to stop future billing.
-          </li>
-          <li>
-            <strong>Pause Policy</strong> Services cannot be paused during the
-            initial 3-month commitment period. After the initial commitment,
-            clients may request one pause of up to 30 days, subject to coach
-            approval.
-          </li>
-          <li>
-            <strong>Refund Policy</strong> All payments are non-refundable due
-            to the digital and personalized nature of coaching services.
-          </li>
-          <li>
-            <strong>Coaching Services</strong> Online coaching includes personalized training in Trainerize, weekly check-ins with written or recorded feedback, nutrition and habit guidance, progress tracking, and program adjustments with a fuller review approximately every four weeks. Intake and one kickoff call are included, along with review of up to two exercise videos per week. Recurring live calls and daily food-log reviews are not included.
-          </li>
-          <li>
-            <strong>Scope of Support</strong> Coaching includes guidance and
-            recommendations but does not include unlimited real-time access,
-            medical advice, or fully customized meal plans unless explicitly
-            stated.
-          </li>
-          <li>
-            <strong>Client Responsibility</strong> Clients agree to actively
-            participate, communicate honestly, and follow the program to the best
-            of their ability. Failure to engage does not pause billing or extend
-            the program duration.
-          </li>
-          <li>
-            <strong>Check-Ins & Compliance</strong> Clients are responsible for
-            completing scheduled check-ins. Missed check-ins do not roll over or
-            extend the program.
-          </li>
-          <li>
-            <strong>Communication</strong> All communication will take place
-            through Trainerize. Messaging responses are provided within one business day, Monday–Friday.
-          </li>
-          <li>
-            <strong>Results Not Guaranteed</strong> Results from coaching
-            services will vary based on individual factors including effort,
-            consistency, adherence to the program, and lifestyle habits. While
-            the coach provides guidance, support, and expertise, no specific
-            results are guaranteed.
-          </li>
-          <li>
-            <strong>Health & Liability Disclaimer</strong> By participating, you
-            confirm that you are physically able to engage in exercise and
-            understand the risks involved. You agree to consult a physician if
-            necessary and assume full responsibility for your health and
-            well-being.
-          </li>
-          <li>
-            <strong>Payment Issues</strong> If a payment fails, access to
-            services may be paused until payment is successfully processed.
-            Continued failed payments may result in termination of services.
-          </li>
-          <li>
-            <strong>Payment Obligations & Collections</strong> By enrolling, you
-            agree to complete all payments associated with the minimum 3-month
-            commitment. In the event of failed or missed payments, services may
-            be suspended until the account is brought current. The coach
-            reserves the right to pursue any outstanding balances, including but
-            not limited to sending the account to a collections agency or
-            pursuing legal action, where permitted by law. The client agrees to
-            be responsible for any additional costs incurred in the collection
-            of unpaid balances.
-          </li>
-          <li>
-            <strong>Chargebacks & Disputes</strong> By agreeing to these terms,
-            you acknowledge your commitment to the minimum term and agree not to
-            initiate chargebacks for services rendered. Any payment disputes must
-            be addressed directly with the coach.
-          </li>
-          <li>
-            <strong>Program Modifications</strong> The coach reserves the right
-            to modify programming, pricing, or service structure at any time with
-            reasonable notice.
-          </li>
-          <li>
-            <strong>Termination</strong> Services may be terminated at the
-            coach’s discretion due to inappropriate behavior, abuse, or failure
-            to comply with program expectations. No refunds will be issued in
-            such cases.
-          </li>
-          <li>
-            <strong>Governing Law</strong> This agreement shall be governed by
-            the laws of the state in which the coach operates. By purchasing any
-            service, you acknowledge that you have read, understood, and agreed
-            to these terms.
-          </li>
-        </ol>
-      </div>
-    </section>
-    <footer class="footer">
-      <div class="container">
-        <nav class="footer-social-links" aria-label="Social media links">
-          <a
-            href="https://www.facebook.com/profile.php?id=61590606507037"
-            class="footer-social-link"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Fitness By Ken on Facebook"
-          >
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.19 8.44 9.94v-7.03H7.9v-2.91h2.54V9.84c0-2.52 1.49-3.91 3.77-3.91 1.09 0 2.23.2 2.23.2v2.47h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.78l-.44 2.91h-2.34V22C18.34 21.25 22 17.08 22 12.06Z" />
-            </svg>
-            <span class="sr-only">Facebook</span>
-          </a>
-          <a
-            href="https://www.instagram.com/kenneth_personal_trainer?igsh=eWFkMnViYml3bGts&utm_source=qr"
-            class="footer-social-link"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Fitness By Ken on Instagram"
-          >
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <path d="M7.75 2h8.5A5.76 5.76 0 0 1 22 7.75v8.5A5.76 5.76 0 0 1 16.25 22h-8.5A5.76 5.76 0 0 1 2 16.25v-8.5A5.76 5.76 0 0 1 7.75 2Zm0 2A3.75 3.75 0 0 0 4 7.75v8.5A3.75 3.75 0 0 0 7.75 20h8.5A3.75 3.75 0 0 0 20 16.25v-8.5A3.75 3.75 0 0 0 16.25 4h-8.5Zm8.75 2.25a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z" />
-            </svg>
-            <span class="sr-only">Instagram</span>
-          </a>
-        </nav>
-        <nav class="footer-links" aria-label="Legal links">
-          <a href="privacy.html">Privacy Policy</a>
-          <a href="terms.html">Terms & Conditions</a>
-        </nav>
-        <p>© 2026 Fitness By Ken LLC. All rights reserved.</p>
-      </div>
+          <ol>
+            <li>
+              <h2 id="commitment-billing">Commitment & Billing</h2>
+              All coaching services require a minimum three-calendar-month
+              commitment. Online coaching costs $200 per month, billed monthly,
+              with three payments totaling $600 for the initial term. By
+              enrolling, you agree to complete the full 3-month term regardless
+              of usage or participation.
+            </li>
+            <li>
+              <h2 id="auto-renewal">Auto-Renewal</h2>
+              Online coaching continues at $200 per month after the initial
+              three-month commitment unless canceled in accordance with this
+              agreement.
+            </li>
+            <li>
+              <h2 id="cancellation-policy">Cancellation Policy</h2>
+              Cancellation requests must be submitted in writing to your coach
+              through Trainerize before your next billing date. Cancellations
+              will not take effect until the initial 3-month commitment has been
+              completed. After the commitment period, you may cancel at any time
+              to stop future billing.
+            </li>
+            <li>
+              <h2 id="pause-policy">Pause Policy</h2>
+              Services cannot be paused during the initial 3-month commitment
+              period. After the initial commitment, clients may request one
+              pause of up to 30 days, subject to coach approval.
+            </li>
+            <li>
+              <h2 id="refund-policy">Refund Policy</h2>
+              All payments are non-refundable due to the digital and
+              personalized nature of coaching services.
+            </li>
+            <li>
+              <h2 id="coaching-services">Coaching Services</h2>
+              Online coaching includes personalized training in Trainerize,
+              weekly check-ins with written or recorded feedback, nutrition and
+              habit guidance, progress tracking, and program adjustments with a
+              fuller review approximately every four weeks. Intake and one
+              kickoff call are included, along with review of up to two exercise
+              videos per week. Recurring live calls and daily food-log reviews
+              are not included.
+            </li>
+            <li>
+              <h2 id="scope-of-support">Scope of Support</h2>
+              Coaching includes guidance and recommendations but does not
+              include unlimited real-time access, medical advice, or fully
+              customized meal plans unless explicitly stated.
+            </li>
+            <li>
+              <h2 id="client-responsibility">Client Responsibility</h2>
+              Clients agree to actively participate, communicate honestly, and
+              follow the program to the best of their ability. Failure to engage
+              does not pause billing or extend the program duration.
+            </li>
+            <li>
+              <h2 id="check-ins-compliance">Check-Ins & Compliance</h2>
+              Clients are responsible for completing scheduled check-ins. Missed
+              check-ins do not roll over or extend the program.
+            </li>
+            <li>
+              <h2 id="communication">Communication</h2>
+              All communication will take place through Trainerize. Messaging
+              responses are provided within one business day, Monday–Friday.
+            </li>
+            <li>
+              <h2 id="results-not-guaranteed">Results Not Guaranteed</h2>
+              Results from coaching services will vary based on individual
+              factors including effort, consistency, adherence to the program,
+              and lifestyle habits. While the coach provides guidance, support,
+              and expertise, no specific results are guaranteed.
+            </li>
+            <li>
+              <h2 id="health-liability-disclaimer">
+                Health & Liability Disclaimer
+              </h2>
+              By participating, you confirm that you are physically able to
+              engage in exercise and understand the risks involved. You agree to
+              consult a physician if necessary and assume full responsibility
+              for your health and well-being.
+            </li>
+            <li>
+              <h2 id="payment-issues">Payment Issues</h2>
+              If a payment fails, access to services may be paused until payment
+              is successfully processed. Continued failed payments may result in
+              termination of services.
+            </li>
+            <li>
+              <h2 id="payment-obligations-collections">
+                Payment Obligations & Collections
+              </h2>
+              By enrolling, you agree to complete all payments associated with
+              the minimum 3-month commitment. In the event of failed or missed
+              payments, services may be suspended until the account is brought
+              current. The coach reserves the right to pursue any outstanding
+              balances, including but not limited to sending the account to a
+              collections agency or pursuing legal action, where permitted by
+              law. The client agrees to be responsible for any additional costs
+              incurred in the collection of unpaid balances.
+            </li>
+            <li>
+              <h2 id="chargebacks-disputes">Chargebacks & Disputes</h2>
+              By agreeing to these terms, you acknowledge your commitment to the
+              minimum term and agree not to initiate chargebacks for services
+              rendered. Any payment disputes must be addressed directly with the
+              coach.
+            </li>
+            <li>
+              <h2 id="program-modifications">Program Modifications</h2>
+              The coach reserves the right to modify programming, pricing, or
+              service structure at any time with reasonable notice.
+            </li>
+            <li>
+              <h2 id="termination">Termination</h2>
+              Services may be terminated at the coach’s discretion due to
+              inappropriate behavior, abuse, or failure to comply with program
+              expectations. No refunds will be issued in such cases.
+            </li>
+            <li>
+              <h2 id="governing-law">Governing Law</h2>
+              This agreement shall be governed by the laws of the state in which
+              the coach operates. By purchasing any service, you acknowledge
+              that you have read, understood, and agreed to these terms.
+            </li>
+          </ol>
+          <a href="#top">Back to top ↑</a>
+        </article>
+      </section>
+    </main>
+    <details class="contact">
+      <summary>Contact Ken</summary>
+      <form
+        class="contact-form"
+        action="https://formspree.io/f/meennvjg"
+        method="POST"
+      >
+        <input
+          type="text"
+          name="name"
+          placeholder="Jane Doe"
+          aria-label="Name"
+          required
+        />
+
+        <input
+          type="text"
+          name="phone"
+          placeholder="Phone Number"
+          aria-label="Phone number"
+          required
+        />
+
+        <input
+          aria-label="Email"
+          type="email"
+          name="email"
+          placeholder="janedoe@email.com"
+          required
+        />
+
+        <textarea
+          name="message"
+          placeholder="I am interested in learning more about your services."
+          aria-label="Message"
+          required
+        ></textarea>
+
+        <button type="submit" class="btn primary contactButton">
+          Send Message
+        </button>
+      </form>
+    </details>
+    <footer>
+      Fitness By Ken LLC
+      <a href="mailto:info@fitnessbyken.com">info@fitnessbyken.com</a
+      ><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a
+      ><a href="https://www.facebook.com/profile.php?id=61590606507037"
+        >Facebook</a
+      ><a
+        href="https://www.instagram.com/kenneth_personal_trainer?igsh=eWFkMnViYml3bGts&utm_source=qr"
+        >Instagram</a
+      >
     </footer>
-    <script>
-      const hamburger = document.getElementById("hamburger");
-      const navLinks = document.getElementById("navLinksMobile");
-      hamburger.addEventListener("click", () => {
-        navLinks.classList.toggle("active");
-        const isOpen = navLinks.classList.contains("active");
-        hamburger.setAttribute("aria-expanded", isOpen);
-        hamburger.setAttribute(
-          "aria-label",
-          isOpen ? "Close navigation menu" : "Open navigation menu",
-        );
-      });
-    </script>
   </body>
 </html>

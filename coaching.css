@@ -415,3 +415,142 @@ button {
     margin-left: -5vw;
   }
 }
+
+/* Client setup and policies */
+.policy-head,
+.guide-head {
+  background: #090909;
+  color: white;
+  padding-block: clamp(42px, 5vw, 86px);
+}
+.policy-head b,
+.guide-head b {
+  color: #80afff;
+}
+.policy-head h1 {
+  margin-bottom: 0;
+}
+.guide-head {
+  display: grid;
+  grid-template-columns: 1.8fr 1fr;
+  gap: 6vw;
+  align-items: center;
+}
+.guide-head img {
+  width: 100%;
+  height: clamp(300px, 29vw, 520px);
+  object-fit: cover;
+  object-position: 50% 31%;
+  border-radius: 10px;
+}
+.guide-head p {
+  color: #ddd;
+  font-size: 19px;
+}
+.setup {
+  margin-top: 0;
+}
+.setup h2 {
+  font-size: 28px;
+  letter-spacing: -0.04em;
+  line-height: 1.15;
+  margin-bottom: 14px;
+}
+#help p {
+  max-width: 70ch;
+}
+#help .offer-note {
+  font-size: 15px;
+  border-top: 1px solid #ccd2db;
+  padding-top: 20px;
+}
+.policy {
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) minmax(0, 2.8fr);
+  gap: 6vw;
+  max-width: 1480px;
+  margin: auto;
+  padding-top: 48px;
+}
+.policy details {
+  padding: 18px;
+  background: #f2f5fa;
+  border: 0;
+  border-radius: 8px;
+}
+.policy aside a {
+  display: block;
+  margin-top: 12px;
+  font-size: 15px;
+}
+.policy article {
+  max-width: 72ch;
+  line-height: 1.7;
+  color: #384457;
+  overflow-wrap: anywhere;
+}
+.policy article a,
+.policy aside a:hover,
+#help a {
+  color: #1954c7;
+  text-decoration: underline;
+}
+.policy p {
+  max-width: none;
+  color: inherit;
+}
+.policy article > p:first-child {
+  margin-top: 0;
+}
+.policy h2 {
+  border-top: 1px solid #d6dce4;
+  padding-top: 28px;
+  margin: 36px 0 12px;
+  font-size: clamp(24px, 2.3vw, 34px);
+  letter-spacing: -0.035em;
+  line-height: 1.2;
+  color: #12151a;
+  scroll-margin-top: 16px;
+}
+.policy h3 {
+  font-size: 21px;
+  color: #12151a;
+}
+.policy ul,
+.policy ol {
+  padding-left: 1.5em;
+}
+.policy li::marker {
+  color: #215ad1;
+  font-weight: 700;
+}
+.policy ol h2 {
+  display: inline;
+  border: 0;
+  padding: 0;
+  scroll-margin-top: 24px;
+}
+.policy ol h2::after {
+  content: "";
+  display: block;
+  margin-bottom: 10px;
+}
+.policy ol li {
+  border-top: 1px solid #d6dce4;
+  padding: 24px 0;
+}
+@media (max-width: 800px) {
+  .policy,
+  .guide-head {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+  .guide-head img {
+    height: 60vw;
+    max-height: 340px;
+    object-position: 50% 28%;
+  }
+  .policy {
+    padding-top: 28px;
+  }
+}
