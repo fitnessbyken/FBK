@@ -4,454 +4,281 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
-    <link rel="icon" type="image/png" sizes="64x64" href="images/favicon-64.png" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="64x64"
+      href="images/favicon-64.png"
+    />
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
     <meta property="og:site_name" content="Fitness By Ken" />
     <meta property="og:title" content="Fitness By Ken" />
-    <meta property="og:description" content="Personalized online coaching with Ken: training, nutrition habits, and weekly accountability through Trainerize. $200/month with a three-month initial commitment." />
+    <meta
+      property="og:description"
+      content="Personalized online coaching with Ken: training, nutrition habits, and weekly accountability through Trainerize. $200/month with a three-month initial commitment."
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://fitnessbyken.com/images/social-preview.png" />
+    <meta
+      property="og:image"
+      content="https://fitnessbyken.com/images/social-preview.png"
+    />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Fitness By Ken" />
-    <meta name="twitter:description" content="Personalized online coaching with Ken: training, nutrition habits, and weekly accountability through Trainerize. $200/month with a three-month initial commitment." />
-    <meta name="twitter:image" content="https://fitnessbyken.com/images/social-preview.png" />
+    <meta
+      name="twitter:description"
+      content="Personalized online coaching with Ken: training, nutrition habits, and weekly accountability through Trainerize. $200/month with a three-month initial commitment."
+    />
+    <meta
+      name="twitter:image"
+      content="https://fitnessbyken.com/images/social-preview.png"
+    />
     <title>Fitness By Ken</title>
     <meta
       name="description"
       content="Personalized online coaching with Ken: training, nutrition habits, and weekly accountability through Trainerize. $200/month with a three-month initial commitment."
     />
-    <link rel="stylesheet" href="style.css" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="stylesheet" href="coaching.css" />
     <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZZPK3X25HK"></script>
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-ZZPK3X25HK"
+    ></script>
     <script>
       window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
+      function gtag() {
+        dataLayer.push(arguments);
+      }
       gtag("js", new Date());
       gtag("config", "G-ZZPK3X25HK");
     </script>
   </head>
-
-  <body class="home-page">
-    <!-- HEADER / NAV -->
-    <header class="header">
-      <div class="container nav">
-        <a href="index.html" class="logo logo-mark home-nav-logo" aria-label="Fitness By Ken home"><img src="images/logo-circle.svg" alt="" /><span class="nav-logo-text"><span class="nav-logo-title">Fitness By Ken</span><span class="nav-logo-line" aria-hidden="true"></span><span class="nav-logo-tagline">Coaching • Nutrition • Accountability</span></span></a>
-        <div class="nav-links" id="navLinks">
-          <a href="index.html">Home</a>
-          <a href="products.html">Coaching</a>
-
-          <a href="scheduling.html">Schedule</a>
-          <a href="aboutme.html">About</a>
-          <a href="login.html" class="login-link loginHidden">Login</a>
+  <body>
+    <header>
+      <nav>
+        <a class="brand" href="index.html#"
+          ><img src="images/logo-circle.svg" alt="" />Fitness By Ken</a
+        >
+        <div class="links">
+          <a href="products.html">Coaching</a
+          ><a href="index.html#results">Results</a
+          ><a href="aboutme.html">About Ken</a
+          ><a href="scheduling.html">Free call</a
+          ><a class="btn" href="products.html#enroll">Start coaching</a>
         </div>
-      </div>
-
-      <div class="container nav mobile-nav">
-        <a href="index.html" class="logo logo-mark mobile-logo-mark home-nav-logo" aria-label="Fitness By Ken home"><img src="images/logo-circle.svg" alt="" /><span class="nav-logo-text"><span class="nav-logo-title">Fitness By Ken</span><span class="nav-logo-line" aria-hidden="true"></span><span class="nav-logo-tagline">Coaching • Nutrition • Accountability</span></span></a>
-
-        <div class="mobile-right">
-          <a href="login.html" class="login-link loginHidden">Login</a>
-          <button
-            class="hamburger"
-            id="hamburger"
-            type="button"
-            aria-label="Open navigation menu"
-            aria-controls="navLinksMobile"
-            aria-expanded="false"
-          >
-            ☰
-          </button>
-        </div>
-        <div class="nav-links" id="navLinksMobile">
-          <a href="index.html">Home</a>
-          <a href="products.html">Coaching</a>
-
-          <a href="scheduling.html">Schedule</a>
-          <a href="aboutme.html">About</a>
-        </div>
+      </nav>
+      <div class="mobile">
+        <a href="products.html">Coaching</a
+        ><a href="index.html#results">Results</a
+        ><a href="aboutme.html">About Ken</a
+        ><a href="scheduling.html">Free call</a>
       </div>
     </header>
-
-    <!-- BRAND INTRO -->
-    <section class="brand-intro" id="brandIntro" aria-label="Fitness By Ken Coaching">
-      <div class="container">
-        <img
-          class="hero-logo hero-logo-horizontal"
-          src="images/logo-horizontal-nav.svg"
-          alt="Fitness By Ken Coaching"
-        />
-        <img
-          class="hero-logo hero-logo-stacked"
-          src="images/logo-stacked-nav.svg"
-          alt="Fitness By Ken Coaching"
-        />
-      </div>
-    </section>
-
-    <!-- HERO -->
-    <section class="hero">
-      <div class="container hero-content">
-        <h1>Build a stronger, healthier version of yourself.</h1>
-        <br />
-        <p>
-          Personalized online training, nutrition habits, and weekly check-ins with Ken. Build a routine that fits your life, with coaching delivered through Trainerize.
-        </p>
-        <br />
-        <div class="hero-buttons">
-          <a href="products.html#enroll" class="btn primary">Start Coaching — $200/month</a>
-          <a href="scheduling.html" class="btn secondary">Questions? Book a Free Call</a>
-        </div>
-        <p class="offer-note">Three-month initial commitment ($600 total), billed monthly. Month-to-month afterward.</p>
-        <br />
-        <br />
-        <p>
-          NASM Certified Personal Trainer • Certified Nutrition Coach •
-          Menopause Coaching Education
-        </p>
-      </div>
-    </section>
-
-    <section class="sectionIndex"><div class="container"><h2 class="centerMe">One Coaching Plan, Built Around You</h2><div class="grid">
-      <div class="card"><h3 class="wioTitle">Personalized Training</h3><p>A program that fits your goals, experience, schedule, and equipment, with adjustments as you progress.</p></div>
-      <div class="card"><h3 class="wioTitle">Nutrition &amp; Habits</h3><p>Practical nutrition guidance and sustainable habits that support your training and everyday life.</p></div>
-      <div class="card"><h3 class="wioTitle">Weekly Accountability</h3><p>Structured check-ins with written or recorded feedback, plus progress tracking to help you stay consistent.</p></div>
-      <div class="card"><h3 class="wioTitle">Support From Ken</h3><p>Trainerize messaging with responses within one business day, Monday–Friday, and review of up to two exercise videos per week.</p></div>
-    </div></div></section>
-
-    <section class="section why-work-section">
-      <div class="container">
-        <div class="product-section-heading">
-          <span class="section-kicker">Why Work With Me</span>
-          <h2>Coaching Built Around Real Life</h2>
-        </div>
-
-        <div class="why-work-grid">
-          <div class="info-card">
-            <h3>Personal Experience</h3>
-            <p>
-              I know what it feels like to start from scratch because my own
-              fitness journey began with losing over 50 pounds.
-            </p>
-          </div>
-
-          <div class="info-card">
-            <h3>Certified Coaching</h3>
-            <p>
-              You get guidance from a NASM Certified Personal Trainer and
-              Certified Nutrition Coach.
-            </p>
-          </div>
-
-          <div class="info-card">
-            <h3>Simple Structure</h3>
-            <p>
-              Your plan is built around clear training, nutrition habits, and
-              realistic accountability.
-            </p>
-          </div>
-
-          <div class="info-card">
-            <h3>Long-Term Focus</h3>
-            <p>
-              The goal is not a quick fix. It is building a stronger, healthier
-              lifestyle you can actually maintain.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!--  Testimonials -->
-    <section class="results-section">
-      <h2>Client Results & Testimonials</h2>
-      <br />
-      <div class="carousel">
-        <button class="carousel-btn prev" type="button" aria-label="Previous client result">
-          &#10094;
-        </button>
-
-        <div class="carousel-track-container">
-          <div class="carousel-track">
-            <div class="slide">
-              <img
-                src="images/image1.JPG"
-                alt="Client progress photo showing fitness results"
-              />
-            </div>
-
-            <div class="slide">
-              <img
-                src="images/image2.jpeg"
-                alt="Client transformation progress photo"
-              />
-            </div>
-
-            <div class="slide">
-              <img
-                src="images/image3.JPG"
-                alt="Client progress comparison photo"
-              />
-            </div>
-            <!-- <div class="slide">
-              <video
-                class="carousel-video"
-                autoplay
-                muted
-                loop
-                playsinline
-                preload="auto"
-              >
-                <source src="images/image44.mp4" type="video/mp4" />
-              </video>
-            </div> -->
-            <div class="slide">
-              <img
-                src="images/image5.jpeg"
-                alt="Client fitness progress photo"
-              />
-            </div>
-            <div class="slide">
-              <img
-                src="images/image6.JPG"
-                alt="Client result photo from coaching"
-              />
-            </div>
-            <div class="slide">
-              <img
-                src="images/image7.jpeg"
-                alt="Client transformation result photo"
-              />
-            </div>
-          </div>
-        </div>
-
-        <button class="carousel-btn next" type="button" aria-label="Next client result">
-          &#10095;
-        </button>
-      </div>
-
-      <div class="carousel-dots" aria-label="Client result slides">
-        <button
-          class="dot active"
-          type="button"
-          aria-label="Show result 1"
-          aria-current="true"
-        ></button>
-        <button class="dot" type="button" aria-label="Show result 2"></button>
-        <button class="dot" type="button" aria-label="Show result 3"></button>
-        <button class="dot" type="button" aria-label="Show result 4"></button>
-        <button class="dot" type="button" aria-label="Show result 5"></button>
-        <button class="dot" type="button" aria-label="Show result 6"></button>
-      </div>
-
-      <div class="container testimonial-support">
-        <div class="testimonial-card">
-          <h3>Proof Over Promises</h3>
-          <p>
-            These results reflect what happens when training, nutrition,
-            consistency, and accountability work together over time.
-          </p>
-        </div>
-        <div class="testimonial-card">
-          <h3>Coaching That Meets You Where You Are</h3>
-          <p>
-            Whether you are starting fresh or preparing for a performance goal,
-            the plan is built around your current schedule and experience.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ABOUT PREVIEW -->
-    <section class="section alt home-about-preview">
-      <div class="container about">
-        <div>
-          <h1 class="centerMe">About Me</h1>
-          <br />
-          <p>
-            Hi, I'm Kenneth — a NASM Certified Personal Trainer and Certified Nutrition Coach passionate about helping people build strength, confidence, and sustainable habits that last.
-          </p>
-          <p>
-            I have also completed NASM training for Coaching the Female Client Into and Beyond Menopause, and I have helped women navigating perimenopause and menopause start seeing results again after feeling stuck. My coaching has helped clients lose weight, build muscle, and rebuild confidence with a plan that fits their stage of life.
-          </p>
-          <p>
-            My online coaching combines personalized training, nutrition habits, and weekly accountability to help you build a routine that fits your life. I’ve also completed an official HYROX race and continue to challenge myself with strength and endurance goals. You don’t need to be an athlete to work with me—we start where you are.
-          </p>
-          <p>
-            My mission is simple: help you become stronger, healthier, and more confident both inside and outside the gym.
-          </p>
-          <br />
-          <a href="aboutme.html" id="learnMore" class="btn link">Learn More</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section"><div class="container"><h2 class="centerMe">How It Works</h2><div class="process-grid">
-      <div class="process-step"><span>01</span><h3>Join Online</h3><p>Start coaching for $200/month with a three-month initial commitment. Purchase directly, or book a free call if you have questions.</p></div>
-      <div class="process-step"><span>02</span><h3>Build Your Starting Plan</h3><p>Follow the Trainerize setup instructions after purchase and complete your intake with Ken. Your kickoff call helps establish goals and a plan that fits your life.</p></div>
-      <div class="process-step"><span>03</span><h3>Train, Check In, Adjust</h3><p>Follow your workouts in Trainerize, complete weekly check-ins, and get feedback and adjustments as you go.</p></div>
-    </div></div></section>
-    <section class="section start-here-section"><div class="container"><div class="product-section-heading"><h2>Your Next Step</h2></div><div class="coaching-next-steps">
-      <a href="products.html#enroll" class="start-card"><h3>Start Coaching — $200/month</h3><p>See everything included and enroll online. Three-month commitment ($600 total), then month-to-month.</p></a>
-      <a href="scheduling.html" class="start-card"><h3>Questions? Let's Talk</h3><p>Book a free consultation to discuss your goals and whether coaching is a good fit. A call is optional.</p></a>
-    </div></div></section>
-
-    <section class="section homepage-faq-section">
-      <div class="container">
-        <div class="product-section-heading">
-          <span class="section-kicker">Common Questions</span>
-          <h2>Homepage FAQ</h2>
-        </div>
-
-        <div class="product-faq-grid">
-          <div class="faq-card">
-            <h3>Is coaching beginner friendly?</h3>
-            <p>
-              Yes. Your plan is built around your current fitness level,
-              schedule, and experience.
-            </p>
-          </div>
-
-          <div class="faq-card">
-            <h3>Do I need a gym membership?</h3>
-            <p>
-              Not always. Gym access helps, but your plan can be adapted around
-              the equipment you have available.
-            </p>
-          </div>
-
-          <div class="faq-card">
-            <h3>Is nutrition included?</h3>
-            <p>
-              Nutrition and habit guidance is included so your training
-              and food habits support the same goal.
-            </p>
-          </div>
-
-          <div class="faq-card">
-            <h3>What happens during a consultation?</h3>
-            <p>
-              We talk through your goals, what has or has not worked before, and
-              whether online coaching fits your needs. A consultation is optional—you can also enroll directly online.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- CTA -->
-    <section class="cta">
-      <div class="container">
-        <h1>Ready to get started?</h1>
-        
-        <p>Personalized online coaching for $200/month. Three-month initial commitment ($600 total), then month-to-month.</p>
-        <br />
-        <div class="hero-buttons"><a href="products.html#enroll" class="btn primary">Start Coaching — $200/month</a><a href="scheduling.html" class="btn secondary">Book a Free Call</a></div>
-      </div>
-    </section>
-    <section class="section contact-section">
-      <div class="container">
-        <h2>Contact Me</h2>
-        <p>Fill out the form and I’ll get back to you shortly.</p>
-
-        <form
-          class="contact-form"
-          action="https://formspree.io/f/meennvjg"
-          method="POST"
+    <main>
+      <section class="hero wrap">
+        <img src="images/lift.jpg" alt="Ken performing a dumbbell row" /><b
+          >1-on-1 online coaching</b
         >
-          <input type="text" name="name" placeholder="Jane Doe" aria-label="Name" required />
-
-          <input type="text" name="phone" placeholder="Phone Number" aria-label="Phone number" required />
-
-          <input
-            type="email"
-            name="email"
-            placeholder="janedoe@email.com"
-            required
+        <h1>
+          Build strength.<br />Build confidence.<br /><em>Make it last.</em>
+        </h1>
+        <p>
+          I’m Ken. I’ll build your workouts around your schedule and check in
+          every week to help you stay consistent.
+        </p>
+        <div class="actions">
+          <a class="btn" href="products.html#enroll"
+            >Start coaching · $200/month</a
+          ><a href="scheduling.html">Book a free call ↗</a>
+        </div>
+        <small>Three months to start ($600 total), then month-to-month.</small>
+      </section>
+      <section class="wrap" id="plan">
+        <b>What’s included</b>
+        <h2>One plan, built around you.</h2>
+        <div class="grid">
+          <article>
+            <b>01</b>
+            <h3>Personal training</h3>
+            <p>
+              Open Trainerize and see exactly what to do with the time and
+              equipment you have.
+            </p>
+          </article>
+          <article>
+            <b>02</b>
+            <h3>Nutrition coaching</h3>
+            <p>
+              We’ll pick habits you can practice with the foods you enjoy, even
+              on busy days.
+            </p>
+          </article>
+          <article>
+            <b>03</b>
+            <h3>Weekly feedback</h3>
+            <p>
+              Send me your check-in and up to two exercise videos each week.
+              I’ll review your form and adjust your plan.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section id="results" class="wrap soft">
+        <b>Client progress</b>
+        <h2>See the work paying off.</h2>
+        <div class="grid results">
+          <img src="images/image1.JPG" alt="Client progress" /><img
+            src="images/image2.jpeg"
+            alt="Client progress"
+          /><img src="images/image3.JPG" alt="Client progress" /><img
+            loading="lazy"
+            src="images/image5.jpeg"
+            alt="Client fitness progress"
+          /><img
+            loading="lazy"
+            src="images/image6.JPG"
+            alt="Client coaching results"
+          /><img
+            loading="lazy"
+            src="images/image7.jpeg"
+            alt="Client transformation"
           />
+        </div>
+      </section>
+      <section class="row" id="ken">
+        <img src="images/ken.jpg" alt="Coach Ken" />
+        <div>
+          <b>Meet your coach</b>
+          <h2>Hi, I’m Ken.</h2>
+          <p>
+            I’m a NASM Certified Personal Trainer and Certified Nutrition Coach.
+            I help people get stronger, build confidence and find a routine they
+            can keep.
+          </p>
+          <p>
+            When your week changes, we’ll figure out what still fits. Sometimes
+            that means turning a full gym session into a short workout at home.
+          </p>
+          <a href="aboutme.html">My story and my first HYROX race →</a>
+        </div>
+      </section>
+      <section class="row soft">
+        <div>
+          <b>How it works</b>
+          <h2>Your first week.</h2>
+          <p>
+            After you enroll, look for your Trainerize invitation. Set up your
+            account and complete your intake so I can learn about your goals.
+          </p>
+          <p>
+            We’ll talk through your schedule on a kickoff call. Then I’ll build
+            your program and let you know when it’s ready.
+          </p>
+          <a href="products.html">Explore coaching →</a>
+        </div>
+        <img src="images/run.jpg" alt="Ken running on an outdoor track" />
+      </section>
+      <section class="wrap faq">
+        <b>Common questions</b>
+        <h2>Before you start</h2>
+        <details>
+          <summary>Is coaching beginner friendly?</summary>
+          <p>
+            Yes. Your plan is built around your current fitness level, schedule,
+            and experience.
+          </p>
+        </details>
+        <details>
+          <summary>Do I need a gym membership?</summary>
+          <p>
+            Not always. Gym access helps, but your plan can be adapted around
+            the equipment you have available.
+          </p>
+        </details>
+        <details>
+          <summary>Is nutrition included?</summary>
+          <p>
+            Nutrition and habit guidance is included so your training and food
+            habits support the same goal.
+          </p>
+        </details>
+        <details>
+          <summary>What happens during a consultation?</summary>
+          <p>
+            We talk through your goals, what has or has not worked before, and
+            whether online coaching fits your needs. A consultation is
+            optional—you can also enroll directly online.
+          </p>
+        </details>
+      </section>
+      <section class="row soft" id="call">
+        <img src="images/call.jpg" alt="Ken at the track" />
+        <div>
+          <b>Next steps</b>
+          <h2>Ready to train?</h2>
+          <p>
+            Join for $200 a month with a three-month commitment ($600 total),
+            then continue monthly. Have questions first? Let’s talk.
+          </p>
+          <div class="actions">
+            <a class="btn" href="products.html#enroll">Start coaching</a
+            ><a href="scheduling.html">Book a free call ↗</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <details class="contact">
+      <summary>Contact Ken</summary>
+      <form
+        class="contact-form"
+        action="https://formspree.io/f/meennvjg"
+        method="POST"
+      >
+        <input
+          type="text"
+          name="name"
+          placeholder="Jane Doe"
+          aria-label="Name"
+          required
+        />
 
-          <textarea
-            name="message"
-            placeholder="I am interested in learning more about your services."
-            aria-label="Message"
-            required
-          ></textarea>
+        <input
+          type="text"
+          name="phone"
+          placeholder="Phone Number"
+          aria-label="Phone number"
+          required
+        />
 
-          <button type="submit" class="btn primary contactButton">
-            Send Message
-          </button>
-        </form>
-      </div>
-    </section>
+        <input
+          aria-label="Email"
+          type="email"
+          name="email"
+          placeholder="janedoe@email.com"
+          required
+        />
 
-    <!-- FOOTER -->
-    <footer class="footer">
-      <div class="container">
-        <nav class="footer-social-links" aria-label="Social media links">
-          <a
-            href="https://www.facebook.com/profile.php?id=61590606507037"
-            class="footer-social-link"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Fitness By Ken on Facebook"
-          >
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.19 8.44 9.94v-7.03H7.9v-2.91h2.54V9.84c0-2.52 1.49-3.91 3.77-3.91 1.09 0 2.23.2 2.23.2v2.47h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.78l-.44 2.91h-2.34V22C18.34 21.25 22 17.08 22 12.06Z" />
-            </svg>
-            <span class="sr-only">Facebook</span>
-          </a>
-          <a
-            href="https://www.instagram.com/kenneth_personal_trainer?igsh=eWFkMnViYml3bGts&utm_source=qr"
-            class="footer-social-link"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Fitness By Ken on Instagram"
-          >
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <path d="M7.75 2h8.5A5.76 5.76 0 0 1 22 7.75v8.5A5.76 5.76 0 0 1 16.25 22h-8.5A5.76 5.76 0 0 1 2 16.25v-8.5A5.76 5.76 0 0 1 7.75 2Zm0 2A3.75 3.75 0 0 0 4 7.75v8.5A3.75 3.75 0 0 0 7.75 20h8.5A3.75 3.75 0 0 0 20 16.25v-8.5A3.75 3.75 0 0 0 16.25 4h-8.5Zm8.75 2.25a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z" />
-            </svg>
-            <span class="sr-only">Instagram</span>
-          </a>
-        </nav>
-        <nav class="footer-links" aria-label="Legal links">
-          <a href="privacy.html">Privacy Policy</a>
-          <a href="terms.html">Terms & Conditions</a>
-        </nav>
-        <p>© 2026 Fitness By Ken LLC. All rights reserved.</p>
-      </div>
+        <textarea
+          name="message"
+          placeholder="I am interested in learning more about your services."
+          aria-label="Message"
+          required
+        ></textarea>
+
+        <button type="submit" class="btn primary contactButton">
+          Send Message
+        </button>
+      </form>
+    </details>
+    <footer>
+      Fitness By Ken LLC
+      <a href="mailto:info@fitnessbyken.com">info@fitnessbyken.com</a
+      ><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a
+      ><a href="https://www.facebook.com/profile.php?id=61590606507037"
+        >Facebook</a
+      ><a
+        href="https://www.instagram.com/kenneth_personal_trainer?igsh=eWFkMnViYml3bGts&utm_source=qr"
+        >Instagram</a
+      >
     </footer>
-    <script>
-      const hamburger = document.getElementById("hamburger");
-      const navLinks = document.getElementById("navLinksMobile");
-      const brandIntro = document.getElementById("brandIntro");
-      const header = document.querySelector(".header");
-      hamburger.addEventListener("click", () => {
-        navLinks.classList.toggle("active");
-        const isOpen = navLinks.classList.contains("active");
-        hamburger.setAttribute("aria-expanded", isOpen);
-        hamburger.setAttribute(
-          "aria-label",
-          isOpen ? "Close navigation menu" : "Open navigation menu",
-        );
-      });
-
-      const updateHomeNavLogo = () => {
-        if (!brandIntro || !header) return;
-        const introBottom = brandIntro.getBoundingClientRect().bottom;
-        document.body.classList.toggle(
-          "nav-logo-expanded",
-          introBottom <= header.offsetHeight + 8,
-        );
-      };
-
-      updateHomeNavLogo();
-      window.addEventListener("scroll", updateHomeNavLogo, { passive: true });
-      window.addEventListener("resize", updateHomeNavLogo);
-    </script>
-    <script src="JS/carousel.js" defer></script>
   </body>
 </html>

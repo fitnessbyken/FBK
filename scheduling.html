@@ -4,81 +4,107 @@
     <meta charset="utf-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <title>Schedule a Consultation | Fitness By Ken</title>
-    <meta name="description" content="Have questions about online coaching? Book a free consultation with Ken, or enroll online for $200/month with a three-month initial commitment." />
+    <meta
+      name="description"
+      content="Have questions about online coaching? Book a free consultation with Ken, or enroll online for $200/month with a three-month initial commitment."
+    />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
-    <link rel="icon" type="image/png" sizes="64x64" href="images/favicon-64.png" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="64x64"
+      href="images/favicon-64.png"
+    />
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
     <meta property="og:site_name" content="Fitness By Ken" />
     <meta property="og:title" content="Fitness By Ken" />
-    <meta property="og:description" content="Personalized online coaching with Ken: training, nutrition habits, and weekly accountability through Trainerize. $200/month with a three-month initial commitment." />
+    <meta
+      property="og:description"
+      content="Personalized online coaching with Ken: training, nutrition habits, and weekly accountability through Trainerize. $200/month with a three-month initial commitment."
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://fitnessbyken.com/images/social-preview.png" />
+    <meta
+      property="og:image"
+      content="https://fitnessbyken.com/images/social-preview.png"
+    />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Fitness By Ken" />
-    <meta name="twitter:description" content="Personalized online coaching with Ken: training, nutrition habits, and weekly accountability through Trainerize. $200/month with a three-month initial commitment." />
-    <meta name="twitter:image" content="https://fitnessbyken.com/images/social-preview.png" />
-    <link rel="stylesheet" href="style.css" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap"
-      rel="stylesheet"
+    <meta
+      name="twitter:description"
+      content="Personalized online coaching with Ken: training, nutrition habits, and weekly accountability through Trainerize. $200/month with a three-month initial commitment."
     />
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZZPK3X25HK"></script>
+    <meta
+      name="twitter:image"
+      content="https://fitnessbyken.com/images/social-preview.png"
+    />
+    <link rel="stylesheet" href="coaching.css" />
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-ZZPK3X25HK"
+    ></script>
     <script>
       window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
+      function gtag() {
+        dataLayer.push(arguments);
+      }
       gtag("js", new Date());
       gtag("config", "G-ZZPK3X25HK");
     </script>
   </head>
   <body>
-    <!-- HEADER / NAV -->
-    <header class="header">
-      <div class="container nav">
-        <a href="index.html" class="logo logo-mark" aria-label="Fitness By Ken home"><img src="images/logo-horizontal-nav.svg" alt="Fitness By Ken" /></a>
-        <div class="nav-links" id="navLinks">
-          <a href="index.html">Home</a>
-          <a href="products.html">Coaching</a>
-
-          <a href="scheduling.html">Schedule</a>
-          <a href="aboutme.html">About</a>
-          <a href="login.html" class="login-link loginHidden">Login</a>
+    <header>
+      <nav>
+        <a class="brand" href="index.html#"
+          ><img src="images/logo-circle.svg" alt="" />Fitness By Ken</a
+        >
+        <div class="links">
+          <a href="products.html">Coaching</a
+          ><a href="index.html#results">Results</a
+          ><a href="aboutme.html">About Ken</a
+          ><a href="scheduling.html">Free call</a
+          ><a class="btn" href="products.html#enroll">Start coaching</a>
         </div>
-      </div>
-
-      <div class="container nav mobile-nav">
-        <a href="index.html" class="logo logo-mark mobile-logo-mark" aria-label="Fitness By Ken home"><img src="images/logo-circle.svg" alt="Fitness By Ken" /><span>Fitness By Ken</span></a>
-
-        <div class="mobile-right">
-          <a href="login.html" class="login-link loginHidden">Login</a>
-          <button
-            class="hamburger"
-            id="hamburger"
-            type="button"
-            aria-label="Open navigation menu"
-            aria-controls="navLinksMobile"
-            aria-expanded="false"
-          >
-            ☰
-          </button>
-        </div>
-        <div class="nav-links" id="navLinksMobile">
-          <a href="index.html">Home</a>
-          <a href="products.html">Coaching</a>
-
-          <a href="scheduling.html">Schedule</a>
-          <a href="aboutme.html">About</a>
-        </div>
+      </nav>
+      <div class="mobile">
+        <a href="products.html">Coaching</a
+        ><a href="index.html#results">Results</a
+        ><a href="aboutme.html">About Ken</a
+        ><a href="scheduling.html">Free call</a>
       </div>
     </header>
-    <section class="section">
-      <div class="container schedule-consultation">
-        <h1>Questions About Coaching? Let’s Talk.</h1>
-        <p>Book a free consultation to discuss your goals and our $200/month online coaching plan. Coaching has a three-month initial commitment ($600 total), then continues month-to-month.</p>
-        <p>Already ready to begin? <a href="products.html#enroll">Start coaching online</a>—no consultation required.</p>
-
-        <!-- Google Calendar Appointment Scheduling begin -->
+    <main>
+      <section class="row consult soft">
+        <div>
+          <b>Free consultation</b>
+          <h1>Let’s talk about your goals.</h1>
+          <p>
+            Tell me what you’ve tried and where you feel stuck. I’ll answer your
+            questions and walk you through how we’d train together.
+          </p>
+          <div class="actions">
+            <a class="btn" href="#calendar">Choose a time ↓</a
+            ><a href="products.html#enroll">Skip the call and enroll →</a>
+          </div>
+          <p class="fine">
+            The call is optional. Coaching is $200 per month for three months
+            ($600 total), then month-to-month.
+          </p>
+        </div>
+        <img src="images/call.jpg" alt="Ken smiling at the running track" />
+      </section>
+      <section class="wrap booking" id="calendar">
+        <b>Book your call</b>
+        <h2>Choose a time.</h2>
+        <p>
+          If the calendar doesn’t load,
+          <a
+            href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ17qFDUKe4CNbeV-FN1xuVVifO-S-o861YVShc_xthTiGO1sDTUREX_dN3-pG3GSqBw1C99kHDu"
+            target="_blank"
+            rel="noopener"
+            >open Google Calendar ↗</a
+          >
+        </p>
         <iframe
           src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ17qFDUKe4CNbeV-FN1xuVVifO-S-o861YVShc_xthTiGO1sDTUREX_dN3-pG3GSqBw1C99kHDu?gv=true"
           class="google-calendar-scheduler"
@@ -88,66 +114,61 @@
           frameborder="0"
         >
         </iframe>
-        <!-- end Google Calendar Appointment Scheduling -->
-      </div>
-    </section>
-    <!--[if lt IE 7]>
-      <p class="browsehappy">
-        You are using an <strong>outdated</strong> browser. Please
-        <a href="#">upgrade your browser</a> to improve your experience.
-      </p>
-    <![endif]-->
+      </section>
+    </main>
+    <details class="contact">
+      <summary>Contact Ken</summary>
+      <form
+        class="contact-form"
+        action="https://formspree.io/f/meennvjg"
+        method="POST"
+      >
+        <input
+          type="text"
+          name="name"
+          placeholder="Jane Doe"
+          aria-label="Name"
+          required
+        />
 
+        <input
+          type="text"
+          name="phone"
+          placeholder="Phone Number"
+          aria-label="Phone number"
+          required
+        />
 
+        <input
+          aria-label="Email"
+          type="email"
+          name="email"
+          placeholder="janedoe@email.com"
+          required
+        />
 
-    <!-- FOOTER -->
-    <footer class="footer">
-      <div class="container">
-        <nav class="footer-social-links" aria-label="Social media links">
-          <a
-            href="https://www.facebook.com/profile.php?id=61590606507037"
-            class="footer-social-link"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Fitness By Ken on Facebook"
-          >
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.19 8.44 9.94v-7.03H7.9v-2.91h2.54V9.84c0-2.52 1.49-3.91 3.77-3.91 1.09 0 2.23.2 2.23.2v2.47h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.78l-.44 2.91h-2.34V22C18.34 21.25 22 17.08 22 12.06Z" />
-            </svg>
-            <span class="sr-only">Facebook</span>
-          </a>
-          <a
-            href="https://www.instagram.com/kenneth_personal_trainer?igsh=eWFkMnViYml3bGts&utm_source=qr"
-            class="footer-social-link"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Fitness By Ken on Instagram"
-          >
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <path d="M7.75 2h8.5A5.76 5.76 0 0 1 22 7.75v8.5A5.76 5.76 0 0 1 16.25 22h-8.5A5.76 5.76 0 0 1 2 16.25v-8.5A5.76 5.76 0 0 1 7.75 2Zm0 2A3.75 3.75 0 0 0 4 7.75v8.5A3.75 3.75 0 0 0 7.75 20h8.5A3.75 3.75 0 0 0 20 16.25v-8.5A3.75 3.75 0 0 0 16.25 4h-8.5Zm8.75 2.25a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z" />
-            </svg>
-            <span class="sr-only">Instagram</span>
-          </a>
-        </nav>
-        <nav class="footer-links" aria-label="Legal links">
-          <a href="privacy.html">Privacy Policy</a>
-          <a href="terms.html">Terms & Conditions</a>
-        </nav>
-        <p>© 2026 Fitness By Ken LLC. All rights reserved.</p>
-      </div>
+        <textarea
+          name="message"
+          placeholder="I am interested in learning more about your services."
+          aria-label="Message"
+          required
+        ></textarea>
+
+        <button type="submit" class="btn primary contactButton">
+          Send Message
+        </button>
+      </form>
+    </details>
+    <footer>
+      Fitness By Ken LLC
+      <a href="mailto:info@fitnessbyken.com">info@fitnessbyken.com</a
+      ><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a
+      ><a href="https://www.facebook.com/profile.php?id=61590606507037"
+        >Facebook</a
+      ><a
+        href="https://www.instagram.com/kenneth_personal_trainer?igsh=eWFkMnViYml3bGts&utm_source=qr"
+        >Instagram</a
+      >
     </footer>
-    <script>
-      const hamburger = document.getElementById("hamburger");
-      const navLinks = document.getElementById("navLinksMobile");
-      hamburger.addEventListener("click", () => {
-        navLinks.classList.toggle("active");
-        const isOpen = navLinks.classList.contains("active");
-        hamburger.setAttribute("aria-expanded", isOpen);
-        hamburger.setAttribute(
-          "aria-label",
-          isOpen ? "Close navigation menu" : "Open navigation menu",
-        );
-      });
-    </script>
   </body>
 </html>

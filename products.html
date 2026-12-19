@@ -4,196 +4,318 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
-    <link rel="icon" type="image/png" sizes="64x64" href="images/favicon-64.png" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="64x64"
+      href="images/favicon-64.png"
+    />
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
     <meta property="og:site_name" content="Fitness By Ken" />
     <meta property="og:title" content="Fitness By Ken" />
-    <meta property="og:description" content="Personalized online coaching with Ken: training, nutrition habits, and weekly accountability through Trainerize. $200/month with a three-month initial commitment." />
+    <meta
+      property="og:description"
+      content="Personalized online coaching with Ken: training, nutrition habits, and weekly accountability through Trainerize. $200/month with a three-month initial commitment."
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://fitnessbyken.com/images/social-preview.png" />
+    <meta
+      property="og:image"
+      content="https://fitnessbyken.com/images/social-preview.png"
+    />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Fitness By Ken" />
-    <meta name="twitter:description" content="Personalized online coaching with Ken: training, nutrition habits, and weekly accountability through Trainerize. $200/month with a three-month initial commitment." />
-    <meta name="twitter:image" content="https://fitnessbyken.com/images/social-preview.png" />
+    <meta
+      name="twitter:description"
+      content="Personalized online coaching with Ken: training, nutrition habits, and weekly accountability through Trainerize. $200/month with a three-month initial commitment."
+    />
+    <meta
+      name="twitter:image"
+      content="https://fitnessbyken.com/images/social-preview.png"
+    />
     <title>Online Coaching — $200/month | Fitness By Ken</title>
     <meta
       name="description"
       content="Personalized online coaching for $200/month with a three-month commitment. Training, nutrition habits, and weekly check-ins through Trainerize. Join online or book a free call."
     />
-    <link rel="stylesheet" href="style.css" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZZPK3X25HK"></script>
+    <link rel="stylesheet" href="coaching.css" />
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-ZZPK3X25HK"
+    ></script>
     <script>
       window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
+      function gtag() {
+        dataLayer.push(arguments);
+      }
       gtag("js", new Date());
       gtag("config", "G-ZZPK3X25HK");
     </script>
   </head>
   <body>
-    <!-- HEADER / NAV -->
-    <header class="header">
-      <div class="container nav">
-        <a href="index.html" class="logo logo-mark" aria-label="Fitness By Ken home"><img src="images/logo-horizontal-nav.svg" alt="Fitness By Ken" /></a>
-        <div class="nav-links" id="navLinks">
-          <a href="index.html">Home</a>
-          <a href="products.html">Coaching</a>
-
-          <a href="scheduling.html">Schedule</a>
-          <a href="aboutme.html">About</a>
-          <a href="login.html" class="login-link loginHidden">Login</a>
+    <header>
+      <nav>
+        <a class="brand" href="index.html#"
+          ><img src="images/logo-circle.svg" alt="" />Fitness By Ken</a
+        >
+        <div class="links">
+          <a href="products.html">Coaching</a
+          ><a href="index.html#results">Results</a
+          ><a href="aboutme.html">About Ken</a
+          ><a href="scheduling.html">Free call</a
+          ><a class="btn" href="products.html#enroll">Start coaching</a>
         </div>
-      </div>
-
-      <div class="container nav mobile-nav">
-        <a href="index.html" class="logo logo-mark mobile-logo-mark" aria-label="Fitness By Ken home"><img src="images/logo-circle.svg" alt="Fitness By Ken" /><span>Fitness By Ken</span></a>
-
-        <div class="mobile-right">
-          <a href="login.html" class="login-link loginHidden">Login</a>
-          <button
-            class="hamburger"
-            id="hamburger"
-            type="button"
-            aria-label="Open navigation menu"
-            aria-controls="navLinksMobile"
-            aria-expanded="false"
-          >
-            ☰
-          </button>
-        </div>
-        <div class="nav-links" id="navLinksMobile">
-          <a href="index.html">Home</a>
-          <a href="products.html">Coaching</a>
-
-          <a href="scheduling.html">Schedule</a>
-          <a href="aboutme.html">About</a>
-        </div>
+      </nav>
+      <div class="mobile">
+        <a href="products.html">Coaching</a
+        ><a href="index.html#results">Results</a
+        ><a href="aboutme.html">About Ken</a
+        ><a href="scheduling.html">Free call</a>
       </div>
     </header>
-
     <main>
-      <section class="hero membershipPadding">
-        <div class="container">
-          <span class="section-kicker">Online Coaching With Ken</span>
-          <h1>A clear plan. A coach in your corner.</h1>
-          <p>Build strength, improve your habits, and feel more confident with personalized coaching that fits your life. Your training, check-ins, and support stay together in Trainerize.</p>
-          <div class="hero-buttons">
-            <a href="#enroll" class="btn primary">Start Coaching — $200/month</a>
-            <a href="scheduling.html" class="btn secondary">Questions? Book a Free Call</a>
-          </div>
-          <p class="offer-note">Three-month initial commitment ($600 total), billed $200 monthly. Month-to-month afterward.</p>
+      <section class="hero wrap intro">
+        <img src="images/lift.jpg" alt="Ken performing a dumbbell row" /><b
+          >1-on-1 online coaching</b
+        >
+        <h1>
+          A clear plan.<br /><em>A coach in<br />your corner.</em>
+        </h1>
+        <p>
+          Tell me what you want to achieve and what your week looks like. I’ll
+          build your workouts and help you adjust as you go.
+        </p>
+        <div class="actions">
+          <a class="btn" href="#enroll">Start coaching · $200/month</a
+          ><a href="scheduling.html">Book a free call ↗</a>
+        </div>
+        <small>Three months to start ($600 total), then month-to-month.</small>
+      </section>
+      <section class="row enrollment" id="enroll" aria-labelledby="offer-title">
+        <div class="offer soft">
+          <b>Online coaching</b>
+          <h2 id="offer-title">$200 <span>/ month</span></h2>
+          <p>
+            Three monthly payments of $200 ($600 total). After three months,
+            coaching renews at $200 per month until canceled.
+          </p>
+          <form
+            action="https://www.trainerize.me/profile/fitnessbykenllc/"
+            method="get"
+            class="coaching-checkout"
+          >
+            <input
+              type="hidden"
+              name="planGUID"
+              value="bc686c35072d4256835e33b0cd331333"
+            />
+            <input type="hidden" name="mode" value="checkout" />
+            <label class="coaching-consent"
+              ><input type="checkbox" required />
+              <span
+                >I agree to the
+                <a href="terms.html" target="_blank" rel="noopener"
+                  >Terms &amp; Conditions</a
+                >
+                and
+                <a href="privacy.html" target="_blank" rel="noopener"
+                  >Privacy Policy</a
+                >, including the three-month commitment and recurring monthly
+                billing.</span
+              ></label
+            >
+            <button type="submit" class="btn primary">
+              Start Coaching — $200/month
+            </button>
+          </form>
+          <p class="fine">
+            Checkout opens in Trainerize. Stripe processes your payments.
+          </p>
+          <a href="scheduling.html">Questions? Book a free call ↗</a>
+        </div>
+        <div class="included">
+          <h2>What’s included</h2>
+          <ul>
+            <li>
+              <strong>Personalized training:</strong> workouts built around your
+              goals, experience, schedule, and equipment, delivered in
+              Trainerize.
+            </li>
+            <li>
+              <strong>Weekly check-ins:</strong> a structured questionnaire with
+              written or recorded feedback from Ken.
+            </li>
+            <li>
+              <strong>Program adjustments:</strong> changes as needed, with a
+              fuller programming review approximately every four weeks.
+            </li>
+            <li>
+              <strong>Nutrition and habit coaching:</strong> practical guidance
+              and habits to support your training and daily life.
+            </li>
+            <li>
+              <strong>Messaging support:</strong> communicate through
+              Trainerize, with responses within one business day, Monday–Friday.
+            </li>
+            <li>
+              <strong>Technique feedback:</strong> submit up to two exercise
+              videos each week for review.
+            </li>
+            <li>
+              <strong>Progress tracking:</strong> review performance,
+              consistency, and measurements relevant to your goals.
+            </li>
+            <li>
+              <strong>Personal onboarding:</strong> an intake questionnaire and
+              one kickoff call to establish your goals and explain the process.
+            </li>
+          </ul>
+          <p>
+            Ongoing support is through check-ins and messaging. Recurring live
+            calls, daily food-log reviews, and unlimited real-time access are
+            not included.
+          </p>
         </div>
       </section>
-      <section class="section" id="enroll" aria-labelledby="offer-title">
-        <div class="container coaching-offer">
-          <div class="coaching-price-card">
-            <span class="section-kicker">One Plan. Personal Support.</span>
-            <h2 id="offer-title">Monthly Online Coaching</h2>
-            <p class="pricing">$200<span class="coaching-price-period"> / month</span></p>
-            <p>Three monthly payments of $200 ($600 initial commitment). Continues at $200/month after the first three months until canceled under the terms.</p>
-            <p>Ready to begin? Enroll online. A consultation is optional.</p>
-            <form action="https://www.trainerize.me/profile/fitnessbykenllc/" method="get" class="coaching-checkout">
-              <input type="hidden" name="planGUID" value="bc686c35072d4256835e33b0cd331333" />
-              <input type="hidden" name="mode" value="checkout" />
-              <label class="coaching-consent"><input type="checkbox" required /> <span>I agree to the <a href="terms.html" target="_blank" rel="noopener">Terms &amp; Conditions</a> and <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a>, including the three-month commitment and recurring monthly billing.</span></label>
-              <button type="submit" class="btn primary">Start Coaching — $200/month</button>
-            </form>
-            <p class="offer-note">Continue to Trainerize checkout. Payments are processed through Stripe.</p>
-            <a href="scheduling.html" class="coaching-call-link">Have questions? Book a free consultation</a>
-          </div>
-          <div class="coaching-inclusions">
-            <h2>What's included</h2>
-            <ul>
-              <li><strong>Personalized training:</strong> workouts built around your goals, experience, schedule, and equipment, delivered in Trainerize.</li>
-              <li><strong>Weekly check-ins:</strong> a structured questionnaire with written or recorded feedback from Ken.</li>
-              <li><strong>Program adjustments:</strong> changes as needed, with a fuller programming review approximately every four weeks.</li>
-              <li><strong>Nutrition and habit coaching:</strong> practical guidance and habits to support your training and daily life.</li>
-              <li><strong>Messaging support:</strong> communicate through Trainerize, with responses within one business day, Monday–Friday.</li>
-              <li><strong>Technique feedback:</strong> submit up to two exercise videos each week for review.</li>
-              <li><strong>Progress tracking:</strong> review performance, consistency, and measurements relevant to your goals.</li>
-              <li><strong>Personal onboarding:</strong> an intake questionnaire and one kickoff call to establish your goals and explain the process.</li>
-            </ul>
-            <p>Ongoing support is through check-ins and messaging. Recurring live calls, daily food-log reviews, and unlimited real-time access are not included.</p>
-          </div>
+      <section class="soft wrap">
+        <b>After checkout</b>
+        <h2>Getting started</h2>
+        <div class="grid">
+          <article>
+            <b>01</b>
+            <h3>Set up Trainerize</h3>
+            <p>
+              Check your inbox for an invitation. Use your checkout email to set
+              up the app and complete your intake.
+            </p>
+            <a href="getting-started.html">See setup instructions →</a>
+          </article>
+          <article>
+            <b>02</b>
+            <h3>Meet for a kickoff call</h3>
+            <p>
+              We’ll talk through your goals, training history and schedule so I
+              can build your first program.
+            </p>
+          </article>
+          <article>
+            <b>03</b>
+            <h3>Train and check in</h3>
+            <p>
+              Follow your workouts in Trainerize. Each week, tell me what worked
+              and where you need help.
+            </p>
+          </article>
         </div>
       </section>
-      <section class="product-section">
-        <div class="container">
-          <div class="product-section-heading"><span class="section-kicker">Your Next Steps</span><h2>From signing up to getting started</h2></div>
-          <div class="process-grid">
-            <div class="process-step"><span>01</span><h3>Enroll Online</h3><p>Review the coaching terms and complete your purchase through Trainerize checkout. No sales call is required.</p></div>
-            <div class="process-step"><span>02</span><h3>Complete Your Onboarding</h3><p>After purchase, follow the Trainerize account setup instructions and check your email for your invitation. Ken will help with intake and arrange your kickoff call. <a href="getting-started.html">See your getting-started steps</a>.</p></div>
-            <div class="process-step"><span>03</span><h3>Train With Support</h3><p>Get your personalized plan in Trainerize, complete your weekly check-ins, and receive feedback and adjustments along the way.</p></div>
-          </div>
+      <section class="wrap faq">
+        <h2>Before you join</h2>
+        <details>
+          <summary>Is this right for a beginner?</summary>
+          <p>
+            Yes. Coaching starts with your current experience and helps you
+            build a realistic routine. It also suits people returning to
+            training who want structure and accountability.
+          </p>
+        </details>
+        <details>
+          <summary>Do I need a gym?</summary>
+          <p>
+            Your program can be adapted to the equipment you have. Share your
+            setup during onboarding, or book a free call to discuss it first.
+          </p>
+        </details>
+        <details>
+          <summary>What is the commitment?</summary>
+          <p>
+            Three months, billed at $200 per month: $600 in total for the
+            initial term. Coaching then continues month-to-month at $200 unless
+            canceled.
+          </p>
+        </details>
+        <details>
+          <summary>How do I cancel?</summary>
+          <p>
+            Submit a written request to Ken through Trainerize before your next
+            billing date. Cancellation takes effect no earlier than the end of
+            the initial three-month commitment. See the
+            <a href="terms.html">full terms</a>.
+          </p>
+        </details>
+        <details>
+          <summary>Do I have to book a consultation?</summary>
+          <p>
+            No. You can purchase directly on this page. If you want to discuss
+            your goals or ask questions first,
+            <a href="scheduling.html">book a free consultation</a>.
+          </p>
+        </details>
+        <details>
+          <summary>How will we communicate?</summary>
+          <p>
+            Through Trainerize, with weekly check-in feedback and messaging
+            responses within one business day, Monday–Friday. One kickoff call
+            is included; recurring live calls are not.
+          </p>
+        </details>
+        <div class="actions">
+          <a class="btn" href="#enroll">Start coaching</a
+          ><a href="scheduling.html">Book a free call ↗</a>
         </div>
       </section>
-      <section class="product-section">
-        <div class="container">
-          <div class="product-section-heading"><h2>Questions before you join?</h2></div>
-          <div class="product-faq-grid">
-            <div class="faq-card"><h3>Is this right for a beginner?</h3><p>Yes. Coaching starts with your current experience and helps you build a realistic routine. It also suits people returning to training who want structure and accountability.</p></div>
-            <div class="faq-card"><h3>Do I need a gym?</h3><p>Your program can be adapted to the equipment you have. Share your setup during onboarding, or book a free call to discuss it first.</p></div>
-            <div class="faq-card"><h3>What is the commitment?</h3><p>Three months, billed at $200 per month: $600 in total for the initial term. Coaching then continues month-to-month at $200 unless canceled.</p></div>
-            <div class="faq-card"><h3>How do I cancel?</h3><p>Submit a written request to Ken through Trainerize before your next billing date. Cancellation takes effect no earlier than the end of the initial three-month commitment. See the <a href="terms.html">full terms</a>.</p></div>
-            <div class="faq-card"><h3>Do I have to book a consultation?</h3><p>No. You can purchase directly on this page. If you want to discuss your goals or ask questions first, <a href="scheduling.html">book a free consultation</a>.</p></div>
-            <div class="faq-card"><h3>How will we communicate?</h3><p>Through Trainerize, with weekly check-in feedback and messaging responses within one business day, Monday–Friday. One kickoff call is included; recurring live calls are not.</p></div>
-          </div>
-        </div>
-      </section>
-      <section class="cta"><div class="container"><h2>Ready for a plan you can follow?</h2><p>Personalized coaching, weekly accountability, and support from Ken.</p><div class="hero-buttons"><a href="#enroll" class="btn primary">Start Coaching — $200/month</a><a href="scheduling.html" class="btn secondary">Book a Free Call</a></div><p class="offer-note">Three-month initial commitment. $600 total, billed monthly.</p></div></section>
     </main>
+    <details class="contact">
+      <summary>Contact Ken</summary>
+      <form
+        class="contact-form"
+        action="https://formspree.io/f/meennvjg"
+        method="POST"
+      >
+        <input
+          type="text"
+          name="name"
+          placeholder="Jane Doe"
+          aria-label="Name"
+          required
+        />
 
-    <footer class="footer">
-      <div class="container">
-        <nav class="footer-social-links" aria-label="Social media links">
-          <a
-            href="https://www.facebook.com/profile.php?id=61590606507037"
-            class="footer-social-link"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Fitness By Ken on Facebook"
-          >
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.19 8.44 9.94v-7.03H7.9v-2.91h2.54V9.84c0-2.52 1.49-3.91 3.77-3.91 1.09 0 2.23.2 2.23.2v2.47h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.78l-.44 2.91h-2.34V22C18.34 21.25 22 17.08 22 12.06Z" />
-            </svg>
-            <span class="sr-only">Facebook</span>
-          </a>
-          <a
-            href="https://www.instagram.com/kenneth_personal_trainer?igsh=eWFkMnViYml3bGts&utm_source=qr"
-            class="footer-social-link"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Fitness By Ken on Instagram"
-          >
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <path d="M7.75 2h8.5A5.76 5.76 0 0 1 22 7.75v8.5A5.76 5.76 0 0 1 16.25 22h-8.5A5.76 5.76 0 0 1 2 16.25v-8.5A5.76 5.76 0 0 1 7.75 2Zm0 2A3.75 3.75 0 0 0 4 7.75v8.5A3.75 3.75 0 0 0 7.75 20h8.5A3.75 3.75 0 0 0 20 16.25v-8.5A3.75 3.75 0 0 0 16.25 4h-8.5Zm8.75 2.25a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z" />
-            </svg>
-            <span class="sr-only">Instagram</span>
-          </a>
-        </nav>
-        <nav class="footer-links" aria-label="Legal links">
-          <a href="privacy.html">Privacy Policy</a>
-          <a href="terms.html">Terms & Conditions</a>
-        </nav>
-        <p>© 2026 Fitness By Ken LLC. All rights reserved.</p>
-      </div>
+        <input
+          type="text"
+          name="phone"
+          placeholder="Phone Number"
+          aria-label="Phone number"
+          required
+        />
+
+        <input
+          aria-label="Email"
+          type="email"
+          name="email"
+          placeholder="janedoe@email.com"
+          required
+        />
+
+        <textarea
+          name="message"
+          placeholder="I am interested in learning more about your services."
+          aria-label="Message"
+          required
+        ></textarea>
+
+        <button type="submit" class="btn primary contactButton">
+          Send Message
+        </button>
+      </form>
+    </details>
+    <footer>
+      Fitness By Ken LLC
+      <a href="mailto:info@fitnessbyken.com">info@fitnessbyken.com</a
+      ><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a
+      ><a href="https://www.facebook.com/profile.php?id=61590606507037"
+        >Facebook</a
+      ><a
+        href="https://www.instagram.com/kenneth_personal_trainer?igsh=eWFkMnViYml3bGts&utm_source=qr"
+        >Instagram</a
+      >
     </footer>
-    <script>
-      const hamburger = document.getElementById("hamburger");
-      const navLinks = document.getElementById("navLinksMobile");
-      hamburger.addEventListener("click", () => {
-        navLinks.classList.toggle("active");
-        const isOpen = navLinks.classList.contains("active");
-        hamburger.setAttribute("aria-expanded", isOpen);
-        hamburger.setAttribute(
-          "aria-label",
-          isOpen ? "Close navigation menu" : "Open navigation menu",
-        );
-      });
-    </script>
   </body>
 </html>

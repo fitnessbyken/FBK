@@ -4,93 +4,102 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
-    <link rel="icon" type="image/png" sizes="64x64" href="images/favicon-64.png" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="64x64"
+      href="images/favicon-64.png"
+    />
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
     <meta property="og:site_name" content="Fitness By Ken" />
     <meta property="og:title" content="Fitness By Ken" />
-    <meta property="og:description" content="Personalized online coaching with Ken: training, nutrition habits, and weekly accountability through Trainerize. $200/month with a three-month initial commitment." />
+    <meta
+      property="og:description"
+      content="Personalized online coaching with Ken: training, nutrition habits, and weekly accountability through Trainerize. $200/month with a three-month initial commitment."
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://fitnessbyken.com/images/social-preview.png" />
+    <meta
+      property="og:image"
+      content="https://fitnessbyken.com/images/social-preview.png"
+    />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Fitness By Ken" />
-    <meta name="twitter:description" content="Personalized online coaching with Ken: training, nutrition habits, and weekly accountability through Trainerize. $200/month with a three-month initial commitment." />
-    <meta name="twitter:image" content="https://fitnessbyken.com/images/social-preview.png" />
-    <title>About Fitness By Ken</title>
-    <meta name="description" content="Learn Kenneth’s story, coaching philosophy, certifications, and approach to helping clients build sustainable fitness results." />
-    <link rel="stylesheet" href="style.css" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap"
-      rel="stylesheet"
+    <meta
+      name="twitter:description"
+      content="Personalized online coaching with Ken: training, nutrition habits, and weekly accountability through Trainerize. $200/month with a three-month initial commitment."
     />
+    <meta
+      name="twitter:image"
+      content="https://fitnessbyken.com/images/social-preview.png"
+    />
+    <title>About Fitness By Ken</title>
+    <meta
+      name="description"
+      content="Learn Kenneth’s story, coaching philosophy, certifications, and approach to helping clients build sustainable fitness results."
+    />
+    <link rel="stylesheet" href="coaching.css" />
     <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZZPK3X25HK"></script>
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-ZZPK3X25HK"
+    ></script>
     <script>
       window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
+      function gtag() {
+        dataLayer.push(arguments);
+      }
       gtag("js", new Date());
       gtag("config", "G-ZZPK3X25HK");
     </script>
   </head>
-
   <body>
-    <!-- NAV -->
-    <!-- HEADER / NAV -->
-    <header class="header">
-      <div class="container nav">
-        <a href="index.html" class="logo logo-mark" aria-label="Fitness By Ken home"><img src="images/logo-horizontal-nav.svg" alt="Fitness By Ken" /></a>
-        <div class="nav-links" id="navLinks">
-          <a href="index.html">Home</a>
-          <a href="products.html">Coaching</a>
-
-          <a href="scheduling.html">Schedule</a>
-          <a href="aboutme.html">About</a>
-          <a href="login.html" class="login-link loginHidden">Login</a>
+    <header>
+      <nav>
+        <a class="brand" href="index.html#"
+          ><img src="images/logo-circle.svg" alt="" />Fitness By Ken</a
+        >
+        <div class="links">
+          <a href="products.html">Coaching</a
+          ><a href="index.html#results">Results</a
+          ><a href="aboutme.html">About Ken</a
+          ><a href="scheduling.html">Free call</a
+          ><a class="btn" href="products.html#enroll">Start coaching</a>
         </div>
-      </div>
-
-      <div class="container nav mobile-nav">
-        <a href="index.html" class="logo logo-mark mobile-logo-mark" aria-label="Fitness By Ken home"><img src="images/logo-circle.svg" alt="Fitness By Ken" /><span>Fitness By Ken</span></a>
-
-        <div class="mobile-right">
-          <a href="login.html" class="login-link loginHidden">Login</a>
-          <button
-            class="hamburger"
-            id="hamburger"
-            type="button"
-            aria-label="Open navigation menu"
-            aria-controls="navLinksMobile"
-            aria-expanded="false"
-          >
-            ☰
-          </button>
-        </div>
-        <div class="nav-links" id="navLinksMobile">
-          <a href="index.html">Home</a>
-          <a href="products.html">Coaching</a>
-
-          <a href="scheduling.html">Schedule</a>
-          <a href="aboutme.html">About</a>
-        </div>
+      </nav>
+      <div class="mobile">
+        <a href="products.html">Coaching</a
+        ><a href="index.html#results">Results</a
+        ><a href="aboutme.html">About Ken</a
+        ><a href="scheduling.html">Free call</a>
       </div>
     </header>
-
-    <!-- HERO / INTRO -->
-    <section class="section">
-      <div class="container about-hero">
-        <h1>About Me</h1>
-        <p class="subtitle">
-          Helping people build strength, confidence, and long-term results.
-        </p>
-      </div>
-    </section>
-
-    <!-- STORY SECTION -->
-    <section class="section alt">
-      <div class="container split">
-        <div class="about-text">
+    <main>
+      <section class="row">
+        <img
+          src="images/race.jpg"
+          alt="Ken holding his HYROX Nashville patch"
+        />
+        <div>
+          <b>HYROX · Nashville</b>
+          <h1>I’m chasing goals, too.</h1>
+          <p>
+            I finished my first HYROX race in Nashville. I’m proud I did it, and
+            I know I want to come back faster.
+          </p>
+          <p>
+            That’s one of my favorite parts of training. You can celebrate what
+            you’ve done and still have something to work toward.
+          </p>
+          <p>
+            Maybe you’re training for a race. Maybe you just want to walk into
+            the gym and know what to do. Either way, we’ll start with your goal.
+          </p>
+          <a href="#story">Read my full story →</a>
+        </div>
+      </section>
+      <section id="story" class="row soft">
+        <img src="images/ken.jpg" alt="Coach Ken" />
+        <div>
           <h2>My Story</h2>
           <p>
             I got started in the fitness industry after going through my own
@@ -98,7 +107,7 @@
             help of a coach, and the experience completely changed my life—not
             just physically, but mentally as well.
           </p>
-          <br />
+
           <p>
             That journey inspired me to help others create the same kind of
             lasting transformation for themselves. Through both personal
@@ -107,21 +116,12 @@
             building structure, consistency, accountability, and habits that fit
             your lifestyle.
           </p>
-          <br />
-          <h3>Challenging Myself Through HYROX</h3>
-          <p>
-            I’ve completed an official HYROX race, and I’m continuing to work on
-            my own strength, endurance, and performance. Having a goal to train
-            toward keeps me learning and gives me another reason to show up
-            consistently. I bring that same focus on steady progress to my
-            coaching—you don’t need to be training for a race to get started.
-          </p>
-          <br />
+
           <p>
             My goal is simple: to help people create sustainable systems that
             lead to real, long-term results both inside and outside the gym.
           </p>
-          <br />
+
           <p>
             I am also NASM trained in Coaching the Female Client Into and Beyond
             Menopause, which helps me better support women navigating changes in
@@ -129,141 +129,101 @@
             stages of life.
           </p>
         </div>
+      </section>
+      <!-- VALUES -->
+      <section class="wrap">
+        <div class="container">
+          <h2 class="centerMe">My Approach</h2>
 
-        <div class="about-box">
-          <h3 class="centerMe">What I Focus On</h3>
-          <ul>
-            <li>Strength & conditioning</li>
-            <li>Fat loss</li>
-            <li>Habit building</li>
-            <li>Long-term consistency</li>
-            <li>Real accountability</li>
-            <li>Nutrition guidance</li>
-            <li>Women's life-stage coaching</li>
-          </ul>
-        </div>
-      </div>
-    </section>
+          <div class="grid">
+            <div class="card approachCard">
+              <h3 class="centerMe">Simplicity</h3>
+              <p>No overcomplicated plans. Just what works.</p>
+            </div>
 
-    <!-- VALUES -->
-    <section class="section">
-      <div class="container">
-        <h2 class="centerMe">My Approach</h2>
+            <div class="card approachCard">
+              <h3 class="centerMe">Consistency</h3>
+              <p>Small actions done consistently create results.</p>
+            </div>
 
-        <div class="grid">
-          <div class="card approachCard">
-            <h3 class="centerMe">Simplicity</h3>
-            <p>No overcomplicated plans. Just what works.</p>
-          </div>
-
-          <div class="card approachCard">
-            <h3 class="centerMe">Consistency</h3>
-            <p>Small actions done consistently create results.</p>
-          </div>
-
-          <div class="card approachCard">
-            <h3 class="centerMe">Accountability</h3>
-            <p>You don’t have to do it alone—I help you stay on track.</p>
+            <div class="card approachCard">
+              <h3 class="centerMe">Accountability</h3>
+              <p>You don’t have to do it alone—I help you stay on track.</p>
+            </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- CTA -->
-    <section class="cta">
-      <div class="container">
-        <h2>Ready to start?</h2>
-        <p>Let’s build something sustainable together.</p>
-        <br />
-        <div class="hero-buttons">
-          <a href="products.html#enroll" class="btn primary">Start Coaching — $200/month</a>
-          <a href="scheduling.html" class="btn secondary">Questions? Book a Free Call</a>
+      <!-- CTA -->
+      <section class="row soft" id="call">
+        <img src="images/call.jpg" alt="Ken at the track" />
+        <div>
+          <b>Next steps</b>
+          <h2>Ready to train?</h2>
+          <p>
+            Join for $200 a month with a three-month commitment ($600 total),
+            then continue monthly. Have questions first? Let’s talk.
+          </p>
+          <div class="actions">
+            <a class="btn" href="products.html#enroll">Start coaching</a
+            ><a href="scheduling.html">Book a free call ↗</a>
+          </div>
         </div>
-        <p class="offer-note">Three-month initial commitment ($600 total), billed monthly. Month-to-month afterward.</p>
-      </div>
-    </section>
+      </section>
+    </main>
+    <details class="contact">
+      <summary>Contact Ken</summary>
+      <form
+        class="contact-form"
+        action="https://formspree.io/f/meennvjg"
+        method="POST"
+      >
+        <input
+          type="text"
+          name="name"
+          placeholder="Jane Doe"
+          aria-label="Name"
+          required
+        />
 
-    <section class="section contact-section">
-      <div class="container">
-        <h2>Contact Me</h2>
-        <p>Fill out the form and I’ll get back to you shortly.</p>
+        <input
+          type="text"
+          name="phone"
+          placeholder="Phone Number"
+          aria-label="Phone number"
+          required
+        />
 
-        <form
-          class="contact-form"
-          action="https://formspree.io/f/meennvjg"
-          method="POST"
-        >
-          <input type="text" name="name" placeholder="Jane Doe" aria-label="Name" required />
+        <input
+          aria-label="Email"
+          type="email"
+          name="email"
+          placeholder="janedoe@email.com"
+          required
+        />
 
-          <input type="text" name="phone" placeholder="Phone Number" aria-label="Phone number" required />
+        <textarea
+          name="message"
+          placeholder="I am interested in learning more about your services."
+          aria-label="Message"
+          required
+        ></textarea>
 
-          <input
-            type="email"
-            name="email"
-            placeholder="janedoe@email.com"
-            required
-          />
-
-          <textarea
-            name="message"
-            placeholder="I am interested in learning more about your services."
-            aria-label="Message"
-            required
-          ></textarea>
-
-          <button type="submit" class="btn primary">Send Message</button>
-        </form>
-      </div>
-    </section>
-
-    <!-- FOOTER -->
-    <footer class="footer">
-      <div class="container">
-        <nav class="footer-social-links" aria-label="Social media links">
-          <a
-            href="https://www.facebook.com/profile.php?id=61590606507037"
-            class="footer-social-link"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Fitness By Ken on Facebook"
-          >
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.19 8.44 9.94v-7.03H7.9v-2.91h2.54V9.84c0-2.52 1.49-3.91 3.77-3.91 1.09 0 2.23.2 2.23.2v2.47h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.78l-.44 2.91h-2.34V22C18.34 21.25 22 17.08 22 12.06Z" />
-            </svg>
-            <span class="sr-only">Facebook</span>
-          </a>
-          <a
-            href="https://www.instagram.com/kenneth_personal_trainer?igsh=eWFkMnViYml3bGts&utm_source=qr"
-            class="footer-social-link"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Fitness By Ken on Instagram"
-          >
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <path d="M7.75 2h8.5A5.76 5.76 0 0 1 22 7.75v8.5A5.76 5.76 0 0 1 16.25 22h-8.5A5.76 5.76 0 0 1 2 16.25v-8.5A5.76 5.76 0 0 1 7.75 2Zm0 2A3.75 3.75 0 0 0 4 7.75v8.5A3.75 3.75 0 0 0 7.75 20h8.5A3.75 3.75 0 0 0 20 16.25v-8.5A3.75 3.75 0 0 0 16.25 4h-8.5Zm8.75 2.25a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z" />
-            </svg>
-            <span class="sr-only">Instagram</span>
-          </a>
-        </nav>
-        <nav class="footer-links" aria-label="Legal links">
-          <a href="privacy.html">Privacy Policy</a>
-          <a href="terms.html">Terms & Conditions</a>
-        </nav>
-        <p>© 2026 Fitness By Ken LLC. All rights reserved.</p>
-      </div>
+        <button type="submit" class="btn primary contactButton">
+          Send Message
+        </button>
+      </form>
+    </details>
+    <footer>
+      Fitness By Ken LLC
+      <a href="mailto:info@fitnessbyken.com">info@fitnessbyken.com</a
+      ><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a
+      ><a href="https://www.facebook.com/profile.php?id=61590606507037"
+        >Facebook</a
+      ><a
+        href="https://www.instagram.com/kenneth_personal_trainer?igsh=eWFkMnViYml3bGts&utm_source=qr"
+        >Instagram</a
+      >
     </footer>
-    <script>
-      const hamburger = document.getElementById("hamburger");
-      const navLinks = document.getElementById("navLinksMobile");
-      hamburger.addEventListener("click", () => {
-        navLinks.classList.toggle("active");
-        const isOpen = navLinks.classList.contains("active");
-        hamburger.setAttribute("aria-expanded", isOpen);
-        hamburger.setAttribute(
-          "aria-label",
-          isOpen ? "Close navigation menu" : "Open navigation menu",
-        );
-      });
-    </script>
   </body>
 </html>
