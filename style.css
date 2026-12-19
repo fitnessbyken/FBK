@@ -1992,3 +1992,24 @@ body {
     }
   }
 }
+
+/* Single monthly coaching offer */
+.offer-note { font-size: .95rem; line-height: 1.6; margin-top: 1.25rem; }
+.coaching-offer { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 2.5rem; align-items: start; }
+.coaching-price-card { padding: 2rem; border: 2px solid #b4935a; border-radius: 16px; background: #fff; color: #222; }
+.coaching-price-card p { margin: 1rem 0; }
+.coaching-price-period { font-size: 1rem; font-weight: 500; }
+.coaching-inclusions li { margin-bottom: 1.1rem; line-height: 1.7; }
+.coaching-inclusions ul { padding-left: 1.3rem; margin: 1.5rem 0; }
+.coaching-consent { display: flex; align-items: flex-start; gap: .65rem; line-height: 1.6; margin: 1.5rem 0; font-size: .95rem; }
+.coaching-consent input { width: 20px; height: 20px; flex: 0 0 20px; margin-top: .25rem; }
+.coaching-checkout .btn { width: 100%; cursor: pointer; font: inherit; font-weight: 700; border: 0; }
+.coaching-call-link { display: inline-block; margin-top: .5rem; }
+.coaching-next-steps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
+#enroll { scroll-margin-top: 100px; }
+.coaching-price-card a:not(.btn), .schedule-consultation p a { text-decoration: underline; }
+.btn:focus-visible, .coaching-consent input:focus-visible { outline: 3px solid #b4935a; outline-offset: 4px; }
+@media (max-width: 760px) { .coaching-offer, .coaching-next-steps { grid-template-columns: 1fr; } .coaching-price-card { padding: 1.5rem; } }
+.hero-buttons { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px; margin-top: 1.25rem; }
+.hero-buttons .btn { display: inline-block; text-align: center; }
+.cta .secondary { color: #fff; border-color: #fff; }
